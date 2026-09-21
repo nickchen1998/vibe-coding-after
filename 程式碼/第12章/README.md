@@ -142,4 +142,4 @@ query_loki_logs      → 成功取回結構化日誌與指標查詢結果
 
 本目錄程式碼為本書原創。設定檔沿自第 8、11 章的部署設定。
 `grafana/mcp-grafana` 為 Grafana Labs 維護的獨立專案，授權 Apache-2.0
-（與 Grafana 本體、Loki 的 AGPLv3 不同），詳見專案根目錄的 `NOTICE.md`。
+（與 Grafana 本體、Loki 的 AGPLv3 不同），詳見專案根目錄 `README.md` 的「授權」一節。

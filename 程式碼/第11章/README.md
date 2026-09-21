@@ -103,4 +103,4 @@ filename="/var/log/app/attack.log" ... status=""
 第 8 章的部署設定；其單機設定與資料源佈建方式改編自 Grafana 官方文件
 （Loki 部署：<https://grafana.com/docs/loki/latest/setup/install/docker/>；
 Grafana 佈建：<https://grafana.com/docs/grafana/latest/administration/provisioning/>）。
-所用工具的授權清單見專案根目錄的 `NOTICE.md`。
+所用工具的授權清單見專案根目錄 `README.md` 的「授權」一節。

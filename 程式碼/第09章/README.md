@@ -117,4 +117,4 @@ Explore 右上角預設只查「過去 1 小時」。查不到資料時，第一
 與資料源佈建方式改編自 Grafana 官方文件（Loki 部署：
 <https://grafana.com/docs/loki/latest/setup/install/docker/>；Grafana 資料源佈建：
 <https://grafana.com/docs/grafana/latest/administration/provisioning/>）。
-所用工具的授權清單見專案根目錄的 `NOTICE.md`。
+所用工具的授權清單見專案根目錄 `README.md` 的「授權」一節。

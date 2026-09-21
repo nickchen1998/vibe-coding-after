@@ -27,12 +27,13 @@ poetry.lock
 
 # ── 書稿工作區（留在本機，不進這個公開倉庫）──────
 章節/
+_to_delete/
 圖檔/
 圖片原始檔/
 工具/
 CLAUDE.md
 參考書排版規範.md
-參考內文撰寫方法及排版.pdf
+*.pdf
 第10章-表說待補.md
 程式碼上GitHub盤點.md
 *.docx
